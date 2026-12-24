@@ -1,7 +1,7 @@
 
 # GRC, IT Audit & AI Governance Portfolio
 
-Welcome to my Governance, Risk & Compliance (GRC) and IT Audit portfolio. These workpapers demonstrate hands-on experience across Enterprise Risk Management, Identity and Access Assurance, and Third-Party AI vendor risk grounded in my background in Banking Risk, ITGC, and UAT.
+Welcome to my Governance, Risk & Compliance (GRC) and IT Audit portfolio. These workpapers demonstrate hands-on experience across Enterprise Risk Management, Identity and Access Assurance, and Third-Party AI vendor risk, grounded in my background in Banking Risk, ITGC, and UAT.
 
 ### 📂 Live Workbooks (View-Only)
 **[Access all three project spreadsheets in Google Drive](https://drive.google.com/drive/folders/1rYbvRkxPCC0HJfk85nlvxmqEHvTqa5M7?usp=drive_link)**
