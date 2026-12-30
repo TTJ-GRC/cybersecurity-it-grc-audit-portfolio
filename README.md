@@ -1,10 +1,10 @@
 
 # GRC, IT Audit & AI Governance Portfolio
 
-Welcome to my Governance, Risk & Compliance (GRC) and IT Audit portfolio. These workpapers demonstrate hands-on experience across Enterprise Risk Management, Identity and Access Assurance, and Third-Party AI vendor risk, grounded in my background in Banking Risk, ITGC, and UAT.
+Welcome to my Governance, Risk & Compliance (GRC) and IT Audit portfolio. These workpapers demonstrate hands-on experience across Enterprise Risk Management, Identity and Access Assurance, Third-Party AI Vendor Risk, and Enterprise AI Governance & Policy Enablement, grounded in my background in Banking Risk, ITGC, and UAT.
 
 ### 📂 Live Workbooks (View-Only)
-**[Access all three project spreadsheets in Google Drive](https://drive.google.com/drive/folders/1rYbvRkxPCC0HJfk85nlvxmqEHvTqa5M7?usp=drive_link)**
+**[Access all four projects in Google Drive](https://drive.google.com/drive/folders/1rYbvRkxPCC0HJfk85nlvxmqEHvTqa5M7)**
 
 ---
 
@@ -36,3 +36,9 @@ Project Summary: During my four years as an Enterprise Testing Specialist at PNC
 For this simulation, I evaluated Q4 2026 user access for a fictional 450-bed acute care facility, Mercy Valley Hospital, reconciling a 25-user Oracle Health EHR and Oracle Cloud ERP entitlement extract against the active and separated HR roster. The review was structured around HIPAA Security Rule safeguards (45 CFR § 164.308(a)(4) and § 164.312(a)(1)), NIST SP 800-53 Rev. 5 (AC-2, AC-5, AC-6), and ITGC / SOX General Controls—mirroring the population completeness checks, role-alignment testing, and documentation standards used in real-world IT audits.
 
 Across the 25 reviewed accounts, 20 passed testing (80.0%) and 5 triggered control exceptions (20.0%—2 High, 3 Medium), including a terminated employee account that remained active post-separation, a critical accounts payable Segregation of Duties conflict, privilege creep following an internal transfer, a shared generic clinic login, and a dormant contractor account with elevated privileges. Each exception is documented in a formal findings and remediation log complete with root-cause analysis, risk impact, owner assignments, and SLA-bound management action plans—paired with an executive summary ready for compliance and leadership review.
+
+
+## 4. Enterprise AI Acceptable Use Policy & Enablement Playbook (*Cresthaven National Bank*)
+
+Project Summary: A condensed, 3-page banking governance artifact aligned to NIST AI RMF, ISO/IEC 42001, and GLBA Safeguards. It defines approved vs. prohibited AI tiers, data-classification guardrails, agentic/MCP restrictions, safe-prompting examples, a 5-step human-in-the-loop review checklist, Red-tier incident SLAs, and role-based training evidence.
+.
